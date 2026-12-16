@@ -182,7 +182,7 @@ if user_test:
     user_test_html += "".join(f"<p>{esc(p)}</p>" for p in user_test.get("notes", []))
 else:
     user_test_html = """<div class="todo"><b>To add after the user test (planned for this weekend).</b>
-    My wife, who works some night shifts at YCCI, and two classmates will each try three tasks while I time them:
+    My wife, who sometimes works late shifts, and two classmates will each try three tasks while I time them:
     (1) request a walking escort from where they are, the way they do it today and then with Beacon; (2) find out
     whether anything was reported on their route tonight; (3) post an alert and a comment. I will record the times,
     one quote from each person, and anything that confused them. Until then this section has no user evidence.</div>"""
@@ -344,9 +344,7 @@ the "How Beacon's AI works" panel that shows every model call with its tokens an
 <h2><span class="num">2</span>Motivation</h2>
 <p><b>Who has this problem.</b> About {YALE_TOTAL:,} people study or work at Yale: {YALE['students']:,} students,
 {YALE['faculty']:,} faculty, and {YALE['staff']:,} staff (Yale Office of Institutional Research, Fall 2024). Many of them walk
-between buildings, garages, and the train station after dark. One of them is my wife. She works at the Yale Center for
-Clinical Investigation on Church Street South, parks downtown, and sometimes works night shifts. When she walks to her car at
-11 p.m., the questions are simple: <i>is anything going on between here and my car, who do I call, and will anyone know if I
+between buildings, garages, and the train station after dark. One of them is my wife, who sometimes works late shifts. When she walks to her car at the end of one, the questions are simple: <i>is anything going on between here and my car, who do I call, and will anyone know if I
 don't make it?</i></p>
 <p><b>Why now.</b> In the two weeks before I started this project:</p>
 <ul>
@@ -448,7 +446,7 @@ its own prompt-cache key, so its fixed instructions are billed as cached input o
 
 <h3>One real run, step by step</h3>
 <p>The screenshots below come from one scripted session against a fresh copy of the app, with real model calls. Jordan Lee, a
-fictional night-shift staff member at YCCI who stands in for my wife, gets ready to walk to her car.</p>
+fictional night-shift staff member at YCCI, gets ready to walk to her car.</p>
 <p><b>Step 1. She asks Beacon.</b> "I'm finishing my night shift at YCCI around 11. Is it OK to walk to the Temple Street
 Garage?" The Concierge made {chat_run['requests']} model calls and these tool calls:</p>
 {tool_steps(chat_run)}
@@ -724,7 +722,7 @@ def build_slides() -> str:
                    if user_test and user_test.get("quotes") else
                    f"<p class='small'><b>Real user:</b> {esc(user_test['slide'])}</p>"
                    if user_test and user_test.get("slide") else
-                   "<div class='todo'>User test this weekend: my wife (YCCI night shifts) and two classmates. Times and quotes go here.</div>")
+                   "<div class='todo'>User test this weekend: my wife and two classmates. Times and quotes go here.</div>")
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bulldog Beacon · slides</title>
@@ -745,7 +743,7 @@ def build_slides() -> str:
 
 <section><div class="bar"></div><h2>The problem</h2>
   <ul>
-    <li>{YALE_TOTAL:,} people study or work at Yale. Many walk to cars, garages, and trains after dark. One is my wife, who works night shifts at YCCI.</li>
+    <li>{YALE_TOTAL:,} people study or work at Yale. Many walk to cars, garages, and trains after dark. One is my wife, who sometimes works late shifts.</li>
     <li>October 2026: a Yale officer fired into a car next to Evans Hall during a crisis call, and a Yale employee was shot at 4 a.m. arriving at work.</li>
     <li>Yale's services are good, but they're spread across many pages, and even the escort number appears two different ways.</li>
     <li>Public apps mix real reports with rumor and profiling, and they leave people more anxious.</li>
