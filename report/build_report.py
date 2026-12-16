@@ -182,7 +182,7 @@ if user_test:
     user_test_html += "".join(f"<p>{esc(p)}</p>" for p in user_test.get("notes", []))
 else:
     user_test_html = """<div class="todo"><b>To add after the user test (planned for this weekend).</b>
-    My wife, who sometimes works late shifts, and two classmates will each try three tasks while I time them:
+    My wife and two classmates will each try three tasks while I time them:
     (1) request a walking escort from where they are, the way they do it today and then with Beacon; (2) find out
     whether anything was reported on their route tonight; (3) post an alert and a comment. I will record the times,
     one quote from each person, and anything that confused them. Until then this section has no user evidence.</div>"""
@@ -344,7 +344,7 @@ the "How Beacon's AI works" panel that shows every model call with its tokens an
 <h2><span class="num">2</span>Motivation</h2>
 <p><b>Who has this problem.</b> About {YALE_TOTAL:,} people study or work at Yale: {YALE['students']:,} students,
 {YALE['faculty']:,} faculty, and {YALE['staff']:,} staff (Yale Office of Institutional Research, Fall 2024). Many of them walk
-between buildings, garages, and the train station after dark. One of them is my wife, who sometimes works late shifts. When she walks to her car at the end of one, the questions are simple: <i>is anything going on between here and my car, who do I call, and will anyone know if I
+between buildings, garages, and the train station after dark. One of them is my wife. When she makes that walk, the questions are simple: <i>is anything going on between here and my car, who do I call, and will anyone know if I
 don't make it?</i></p>
 <p><b>Why now.</b> In the two weeks before I started this project:</p>
 <ul>
@@ -743,7 +743,7 @@ def build_slides() -> str:
 
 <section><div class="bar"></div><h2>The problem</h2>
   <ul>
-    <li>{YALE_TOTAL:,} people study or work at Yale. Many walk to cars, garages, and trains after dark. One is my wife, who sometimes works late shifts.</li>
+    <li>{YALE_TOTAL:,} people study or work at Yale. Many walk to cars, garages, and trains after dark. One is my wife.</li>
     <li>October 2026: a Yale officer fired into a car next to Evans Hall during a crisis call, and a Yale employee was shot at 4 a.m. arriving at work.</li>
     <li>Yale's services are good, but they're spread across many pages, and even the escort number appears two different ways.</li>
     <li>Public apps mix real reports with rumor and profiling, and they leave people more anxious.</li>
